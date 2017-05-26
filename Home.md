@@ -1,0 +1,1 @@
+O projeto é feito para CRUD direto pela tabela foi feito com PHP, e jquery e é ideal para aqueles cadastros rápidos.
