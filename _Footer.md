@@ -1,1 +1,1 @@
-Criado por Thyago Henrique Pacher - site: [sitesesistemaspg.com.br](sitesesistemaspg.com.br)
+Criado por Thyago Henrique Pacher - site: [http://www.sitesesistemaspg.com.br](http://www.sitesesistemaspg.com.br)
